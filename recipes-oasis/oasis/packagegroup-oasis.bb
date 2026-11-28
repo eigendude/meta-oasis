@@ -14,6 +14,7 @@ RDEPENDS:${PN} = " \
     oasis-msgs \
     oasis-perception-cpp \
     oasis-perception-py \
+    oasis-visualization \
 "
 
 # oasis-perception-cpp requires APIs available in Lyrical but missing in Kilted.

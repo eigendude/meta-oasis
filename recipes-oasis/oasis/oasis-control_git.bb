@@ -8,6 +8,7 @@ RDEPENDS:${PN}:append = " \
     message-filters \
     nav-msgs \
     oasis-msgs \
+    oasis-visualization \
     python3-numpy \
     sensor-msgs \
     std-msgs \
