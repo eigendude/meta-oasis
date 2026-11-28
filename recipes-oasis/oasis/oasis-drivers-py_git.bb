@@ -25,7 +25,7 @@ RDEPENDS:${PN}:append = " \
 
 do_install:append() {
     # ros_ament_python rewrites scripts in lib/${ROS_BPN} with a Python shebang.
-    # Both upstream units execute this Bash helper directly.
+    # The OASIS services execute this Bash helper directly.
     install -d "${D}${ros_libdir}/${ROS_BPN}"
     install -m 0755 "${S}/scripts/delay_launch.sh" \
         "${D}${ros_libdir}/${ROS_BPN}/delay_launch.sh"
