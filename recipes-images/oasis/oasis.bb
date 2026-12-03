@@ -26,5 +26,6 @@ export IMAGE_BASENAME = "oasis"
 
 # SmartHome-specific packages
 IMAGE_INSTALL:append = " \
+    oasis-airlab-memory \
     packagegroup-oasis \
 "

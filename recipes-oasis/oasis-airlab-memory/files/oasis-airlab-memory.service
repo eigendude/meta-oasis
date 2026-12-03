@@ -1,0 +1,19 @@
+[Unit]
+Description=Watch AirLab memory and report activity to the OASIS HUD
+RequiresMountsFor=/data
+ConditionFileIsExecutable=/data/oasis/bin/airlab-memory-sample
+ConditionFileIsExecutable=/data/home/root/.local/bin/oasis-agent-run
+
+[Service]
+Type=exec
+# The wrapper detaches Screen. Supervise the whole session until it exits.
+ExitType=cgroup
+Environment=HOME=/data/home/root
+Environment=XDG_STATE_HOME=/data/home/root/.local/state
+ExecStart=/data/home/root/.local/bin/oasis-agent-run --detach airlab-memory --label "Watch AirLab memory" /bin/sh -ec 'while :; do /data/oasis/bin/airlab-memory-sample; sleep 60; done'
+Restart=always
+RestartSec=10
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target
