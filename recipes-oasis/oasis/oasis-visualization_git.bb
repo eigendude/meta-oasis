@@ -4,6 +4,8 @@ ROS_CN = "oasis"
 ROS_BPN = "oasis_visualization"
 
 DEPENDS:append = " \
+    image-transport \
+    oasis-msgs \
     opencv \
     rclcpp \
     rclcpp-components \
