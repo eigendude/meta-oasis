@@ -4,6 +4,8 @@ ROS_CN = "oasis"
 ROS_BPN = "oasis_visualization"
 
 DEPENDS:append = " \
+    apriltag \
+    apriltag-msgs \
     image-transport \
     oasis-msgs \
     opencv \
