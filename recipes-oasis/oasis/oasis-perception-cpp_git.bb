@@ -10,6 +10,7 @@ DEPENDS:append = " \
     bgslibrary \
     cv-bridge \
     geometry-msgs \
+    image-geometry \
     image-transport \
     message-filters \
     oasis-msgs \
