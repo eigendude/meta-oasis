@@ -12,6 +12,7 @@ DEPENDS:append = " \
     rclcpp \
     rclcpp-components \
     sensor-msgs \
+    tf2-msgs \
 "
 
 RDEPENDS:${PN}:append = " \
